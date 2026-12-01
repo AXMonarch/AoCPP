@@ -3,7 +3,7 @@
 #include <vector>
 
 int main() {
-    std::ifstream file("p1.txt");
+    std::ifstream file("d1.txt");
     std::vector<int> numList;
 
     int num;
